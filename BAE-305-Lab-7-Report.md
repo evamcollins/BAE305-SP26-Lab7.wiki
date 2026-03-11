@@ -161,18 +161,6 @@ Testing confirmed that the app could reliably control the robot through both wir
 
 ---
 
-### Minimum Speed for the Complete Robot
-
-The minimum speed required for the fully assembled robot to move forward was determined experimentally by testing different PWM values.
-
-Minimum speed value:
-
-**________________**
-
-Below this value, the motors did not produce enough torque to overcome friction from the wheels and the chassis. Once the speed exceeded this value, the robot began moving consistently.
-
----
-
 # Discussion
 
 ### Question 1: What is the minimum speed that will move the complete car?
