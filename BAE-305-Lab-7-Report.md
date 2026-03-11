@@ -40,7 +40,7 @@ In the first part of the lab, the robot was assembled using the motors, wheels, 
 
 The battery pack was mounted underneath the robot chassis so that it would not interfere with the robot’s movement. Once the system was powered, serial commands were entered into the Serial Monitor to confirm that the motors responded correctly. This step ensured that the robot hardware and motor control code were functioning before developing the mobile application.
 
-## Robot Control Code
+## Provided Robot Control Code
 
 ```cpp
 // INSERT ROBOT CONTROL CODE USED FOR SERIAL TESTING
@@ -69,6 +69,39 @@ The app was built as an Android application file (.apk) and installed on the sma
 
 ---
 
+# Part 3 – Bluetooth Wireless Control
+
+In the final section of the lab, the robot was modified so that it could be controlled wirelessly using Bluetooth communication. An HC-05 Bluetooth module was connected to the Arduino using pins 2 and 3 for the RX and TX connections. A voltage divider consisting of a 1kΩ and 2kΩ resistor was used to safely connect the Bluetooth module to the Arduino.
+
+Additional code was added to the Arduino program so that commands received from the Bluetooth module could be read and stored in variables representing the robot direction and speed. The control logic of the program was modified so that the robot could respond to commands received from either the serial connection or the Bluetooth module.
+
+The mobile application was also modified to support Bluetooth communication. A BluetoothClient component and a ListPicker button were added to the app interface. The ListPicker allowed the user to select the HC-05 module from the list of paired Bluetooth devices. The control buttons were then modified to send text commands using the BluetoothClient.SendText block instead of serial communication.
+
+Once the modifications were complete, the robot was powered using the battery pack and the Bluetooth connection was tested. The robot was successfully controlled wirelessly using the smartphone application.
+
+---
+
+# Results
+
+# Part 1 – Robot Assembly and Serial Control
+## Modified Robot Control Code
+
+```cpp
+// INSERT ROBOT CONTROL CODE USED FOR SERIAL TESTING
+
+// _____________________________________________
+// _____________________________________________
+// _____________________________________________
+// _____________________________________________
+// _____________________________________________
+// _____________________________________________
+// _____________________________________________
+// _____________________________________________
+// _____________________________________________
+// _____________________________________________
+```
+
+# Part 2 – Mobile App Development
 ## App Layout Screenshot
 
 _Insert screenshot of the App Inventor Designer layout here_
@@ -82,20 +115,9 @@ _Insert screenshot of the App Inventor Designer layout here_
 _Insert screenshot of the App Inventor Blocks environment here_
 
 **Figure 2:** Programming blocks used to control serial communication and robot movement.
-
 ---
 
 # Part 3 – Bluetooth Wireless Control
-
-In the final section of the lab, the robot was modified so that it could be controlled wirelessly using Bluetooth communication. An HC-05 Bluetooth module was connected to the Arduino using pins 2 and 3 for the RX and TX connections. A voltage divider consisting of a 1kΩ and 2kΩ resistor was used to safely connect the Bluetooth module to the Arduino.
-
-Additional code was added to the Arduino program so that commands received from the Bluetooth module could be read and stored in variables representing the robot direction and speed. The control logic of the program was modified so that the robot could respond to commands received from either the serial connection or the Bluetooth module.
-
-The mobile application was also modified to support Bluetooth communication. A BluetoothClient component and a ListPicker button were added to the app interface. The ListPicker allowed the user to select the HC-05 module from the list of paired Bluetooth devices. The control buttons were then modified to send text commands using the BluetoothClient.SendText block instead of serial communication.
-
-Once the modifications were complete, the robot was powered using the battery pack and the Bluetooth connection was tested. The robot was successfully controlled wirelessly using the smartphone application.
-
----
 
 ## Modified Arduino Code for Bluetooth Communication
 
@@ -128,8 +150,6 @@ _Insert screenshot or diagram of HC-05 wiring here_
 **Figure 3:** HC-05 Bluetooth module wiring for wireless communication.
 
 ---
-
-# Results
 
 ## App Testing
 
