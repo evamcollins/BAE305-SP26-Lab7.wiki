@@ -62,11 +62,9 @@ The app was built as an Android application file (.apk) and installed on an andr
 
 In the final section of the lab, the robot was modified so that it could be controlled wirelessly using Bluetooth communication. An HC-05 Bluetooth module was connected to the Arduino using pins 2 and 3 for the RX and TX connections. A voltage divider consisting of a 1kΩ and 2kΩ resistor was used to safely connect the Bluetooth module to the Arduino.
 
-Additional code was added to the Arduino program so that commands received from the Bluetooth module could be read and stored in variables representing the robot direction and speed. (Code was sourced from Lab 7 Manual) The control logic of the program was modified so that the robot could respond to commands received from either the serial connection or the Bluetooth module.
+Additional code was added to the Arduino program so that commands received from the Bluetooth module could be read and stored in variables representing the robot direction and speed (Code was sourced from Lab 7 Manual). The control logic of the program was modified so that the robot could respond to commands received from either the serial connection or the Bluetooth module.
 
 The mobile application was also modified to support Bluetooth communication. A BluetoothClient component and a ListPicker button were added to the app interface. The ListPicker allowed the user to select the HC-05 module from the list of paired Bluetooth devices. The control buttons were then modified to send text commands using the BluetoothClient.SendText block instead of serial communication.
-
-Once the modifications were complete, the robot was powered using the battery pack and the Bluetooth connection was tested. The robot was successfully controlled wirelessly using the smartphone application.
 
 ## Additional code for Arduino IDE (Part 3):
 
